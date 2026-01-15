@@ -1,0 +1,97 @@
+Measures
+-------
+
+	1. Implict Measures
+
+	2. Explict Measures
+
+	3. Calculated Measures
+
+		- TechProfit = CALCULATE(SUM(Orders[Profit]), Orders[Category]="Technology"])
+
+		- coporateProfit = CALCULATE(SUM(Orders[Profit]), Orders[Segment]="corporate"])
+
+
+Column / Field / Variable / Feature
+
+
+Calculated Measures vs Calculated Columns
+
+
+DAX Functions
+-------------
+
+DAX : Data Analysis Xpressions
+
+It is used in PowerBI for creating calculated columns, measures and custom tables. 
+
+It is a  collection of functions, operators and constant that can be used in a formula or expression, 
+
+to calculate and return one or more values. 
+
+
+	Date Functions
+
+	Text Functions
+
+	Numeric Functions
+
+	Logical Functions
+
+
+Date Function
+
+	Order Date    = Day(Orders1[Order Date].[Date])
+	Order Month   = MONTH(Orders1[Order Date].[Date])
+	Order Quarter = QUARTER(Orders1[Order Date].[Date])
+	Order year    = Year(Orders1[Order Date].[Date])
+
+
+Text Function
+-------------
+
+	df["left"] = df["productid"].str[0:3]
+
+	UPPER(text) 
+	LOWER(text)
+
+	LEFT()
+	RIGHT()
+	MID()
+
+	TRIM()
+	LEN()
+	CONCATENATE() : to add 2 strings
+	&             : to add multiple strings            
+
+
+
+	
+Number Function
+
+Logical Function
+----------------
+
+-> load Logical1Data form LogicalFunctions.xlsx Data ( & Logical2Data)
+
+-> if profit value is above 0, it has to give profit else loss : 
+
+	Add New Column
+
+	profit/Loss = IF(Logical1Data[Profit]>0, "Profit","Loss")
+
+
+--> IF ERROR  = IFERROR(Logical1Data[Profit]/Logical1Data[Discount],0)
+
+
+
+load Logical2Data form LogicalFunctions.xlsx 
+---------------------------------------------
+
+AND column = AND(Logical2Data[Maths]>80, Logical2Data[Physics]>60)
+
+
+AND column = OR(Logical2Data[Maths]>80, Logical2Data[Physics]>60)
+
+
+AND column = IF(AND(Logical2Data[Maths]>80, Logical2Data[Physics]>60), "Excellent", "Good")

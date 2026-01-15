@@ -1,0 +1,37 @@
+Sample Questions
+-----------------
+
+Q1. How many people in each department                (countplot or pie plot)
+ 
+Q2. Gender distribution in each department            (stacked barplot or unstacked)
+
+Q3. Age Distribution  ---> Histogram of Age           (histogram)
+
+Q4. Min, Max, Average Salary in Each Department       (table)
+
+Q5. Performance Spread                                (countplot or pie plot)
+
+Q6. Top 5 earners from each country                   Table
+
+Q7. Company growth trend
+
+Q8. Employee Filter as per alphabet
+
+Q9. India vs Newzealand Dashboard
+
+	- count 
+
+	- Average Salary
+
+	- Department wise split
+
+	- Top 5 earners  
+
+
+
+
+
+
+
+
+
